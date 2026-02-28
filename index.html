@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobPortal - Find Your Dream Job</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <h1><i class="fas fa-briefcase"></i> JobPortal</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#jobs" class="nav-link">Jobs</a></li>
+                    <li><a href="#companies" class="nav-link">Companies</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-outline">Login</button>
+                    <button class="btn btn-primary">Post Job</button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Find Your Dream Job</h1>
+                <p>Discover thousands of job opportunities from top companies worldwide</p>
+                <div class="search-bar">
+                    <div class="search-input-group">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Job title, keywords, or company">
+                    </div>
+                    <div class="search-input-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" placeholder="Location">
+                    </div>
+                    <button class="btn btn-primary btn-large">Search Jobs</button>
+                </div>
+                <div class="popular-searches">
+                    <span>Popular searches:</span>
+                    <a href="#">Software Engineer</a>
+                    <a href="#">Data Scientist</a>
+                    <a href="#">Product Manager</a>
+                    <a href="#">UX Designer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Quick Apply</h3>
+                    <p>Apply to jobs instantly with our one-click application system</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Verified Jobs</h3>
+                    <p>All job listings are verified to ensure authenticity and quality</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Career Insights</h3>
+                    <p>Get detailed salary insights and career growth opportunities</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Direct Connect</h3>
+                    <p>Connect directly with recruiters and hiring managers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Technology</h3>
+                    <span>2,543 jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Design</h3>
+                    <span>1,234 jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-chart-bar"></i>
+                    <h3>Marketing</h3>
+                    <span>987 jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Healthcare</h3>
+                    <span>756 jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <span>543 jobs</span>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Engineering</h3>
+                    <span>1,876 jobs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Listings -->
+    <section class="job-listings" id="jobs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Jobs</h2>
+                <div class="filter-tabs">
+                    <button class="filter-tab active">All Jobs</button>
+                    <button class="filter-tab">Remote</button>
+                    <button class="filter-tab">Full-time</button>
+                    <button class="filter-tab">Part-time</button>
+                    <button class="filter-tab">Contract</button>
+                </div>
+            </div>
+            <div class="jobs-grid">
+                <div class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/seed/company1/60/60.jpg" alt="Company Logo">
+                        </div>
+                        <div class="job-info">
+                            <h3>Senior Frontend Developer</h3>
+                            <p class="company-name">TechCorp Solutions</p>
+                        </div>
+                        <div class="job-type">
+                            <span class="badge full-time">Full-time</span>
+                        </div>
+                    </div>
+                    <div class="job-details">
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> San Francisco, CA</span>
+                            <span><i class="fas fa-money-bill-wave"></i> $120k - $160k</span>
+                            <span><i class="fas fa-clock"></i> 2 days ago</span>
+                        </div>
+                        <p class="job-description">We're looking for an experienced Frontend Developer to join our growing team and help build amazing user experiences...</p>
+                        <div class="job-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+                    <div class="job-actions">
+                        <button class="btn btn-outline">Save Job</button>
+                        <button class="btn btn-primary">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/seed/company2/60/60.jpg" alt="Company Logo">
+                        </div>
+                        <div class="job-info">
+                            <h3>Data Scientist</h3>
+                            <p class="company-name">DataTech Analytics</p>
+                        </div>
+                        <div class="job-type">
+                            <span class="badge remote">Remote</span>
+                        </div>
+                    </div>
+                    <div class="job-details">
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                            <span><i class="fas fa-money-bill-wave"></i> $130k - $180k</span>
+                            <span><i class="fas fa-clock"></i> 1 day ago</span>
+                        </div>
+                        <p class="job-description">Join our data science team to work on cutting-edge machine learning projects and drive data-driven decisions...</p>
+                        <div class="job-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+                    <div class="job-actions">
+                        <button class="btn btn-outline">Save Job</button>
+                        <button class="btn btn-primary">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/seed/company3/60/60.jpg" alt="Company Logo">
+                        </div>
+                        <div class="job-info">
+                            <h3>Product Manager</h3>
+                            <p class="company-name">InnovateTech</p>
+                        </div>
+                        <div class="job-type">
+                            <span class="badge full-time">Full-time</span>
+                        </div>
+                    </div>
+                    <div class="job-details">
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> New York, NY</span>
+                            <span><i class="fas fa-money-bill-wave"></i> $140k - $200k</span>
+                            <span><i class="fas fa-clock"></i> 3 days ago</span>
+                        </div>
+                        <p class="job-description">We're seeking a strategic Product Manager to lead product development and drive our product vision...</p>
+                        <div class="job-tags">
+                            <span class="tag">Strategy</span>
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Leadership</span>
+                        </div>
+                    </div>
+                    <div class="job-actions">
+                        <button class="btn btn-outline">Save Job</button>
+                        <button class="btn btn-primary">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/seed/company4/60/60.jpg" alt="Company Logo">
+                        </div>
+                        <div class="job-info">
+                            <h3>UX Designer</h3>
+                            <p class="company-name">Creative Studios</p>
+                        </div>
+                        <div class="job-type">
+                            <span class="badge contract">Contract</span>
+                        </div>
+                    </div>
+                    <div class="job-details">
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Los Angeles, CA</span>
+                            <span><i class="fas fa-money-bill-wave"></i> $80k - $120k</span>
+                            <span><i class="fas fa-clock"></i> 5 days ago</span>
+                        </div>
+                        <p class="job-description">Looking for a talented UX Designer to create intuitive and beautiful user interfaces for our products...</p>
+                        <div class="job-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">User Research</span>
+                            <span class="tag">Prototyping</span>
+                        </div>
+                    </div>
+                    <div class="job-actions">
+                        <button class="btn btn-outline">Save Job</button>
+                        <button class="btn btn-primary">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/seed/company5/60/60.jpg" alt="Company Logo">
+                        </div>
+                        <div class="job-info">
+                            <h3>Backend Engineer</h3>
+                            <p class="company-name">CloudSystems Inc</p>
+                        </div>
+                        <div class="job-type">
+                            <span class="badge remote">Remote</span>
+                        </div>
+                    </div>
+                    <div class="job-details">
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                            <span><i class="fas fa-money-bill-wave"></i> $110k - $150k</span>
+                            <span><i class="fas fa-clock"></i> 1 week ago</span>
+                        </div>
+                        <p class="job-description">We need a skilled Backend Engineer to build scalable APIs and maintain our cloud infrastructure...</p>
+                        <div class="job-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="job-actions">
+                        <button class="btn btn-outline">Save Job</button>
+                        <button class="btn btn-primary">Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-header">
+                        <div class="company-logo">
+                            <img src="https://picsum.photos/seed/company6/60/60.jpg" alt="Company Logo">
+                        </div>
+                        <div class="job-info">
+                            <h3>Marketing Manager</h3>
+                            <p class="company-name">GrowthLab</p>
+                        </div>
+                        <div class="job-type">
+                            <span class="badge full-time">Full-time</span>
+                        </div>
+                    </div>
+                    <div class="job-details">
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Chicago, IL</span>
+                            <span><i class="fas fa-money-bill-wave"></i> $90k - $130k</span>
+                            <span><i class="fas fa-clock"></i> 4 days ago</span>
+                        </div>
+                        <p class="job-description">Join our marketing team to develop and execute innovative marketing strategies and campaigns...</p>
+                        <div class="job-tags">
+                            <span class="tag">Digital Marketing</span>
+                            <span class="tag">SEO</span>
+                            <span class="tag">Content Strategy</span>
+                        </div>
+                    </div>
+                    <div class="job-actions">
+                        <button class="btn btn-outline">Save Job</button>
+                        <button class="btn btn-primary">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="load-more">
+                <button class="btn btn-outline btn-large">Load More Jobs</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Job Seekers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"JobPortal helped me find my dream job in just 2 weeks! The platform is intuitive and the job quality is excellent."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://picsum.photos/seed/person1/60/60.jpg" alt="Sarah Johnson">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <p>Software Developer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The best job search platform I've used. Great filters, real-time updates, and amazing company insights."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://picsum.photos/seed/person2/60/60.jpg" alt="Michael Chen">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>Product Manager</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"I landed my dream remote job through JobPortal. The application process was smooth and hassle-free."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://picsum.photos/seed/person3/60/60.jpg" alt="Emily Davis">
+                        <div>
+                            <h4>Emily Davis</h4>
+                            <p>UX Designer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="stat-number">50,000+</h3>
+                    <p class="stat-label">Active Jobs</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="stat-number">1M+</h3>
+                    <p class="stat-label">Job Seekers</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="stat-number">10,000+</h3>
+                    <p class="stat-label">Companies</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="stat-number">95%</h3>
+                    <p class="stat-label">Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3>Create Account</h3>
+                    <p>Sign up for free and create your professional profile in minutes</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Browse Jobs</h3>
+                    <p>Search through thousands of verified job listings tailored to your skills</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h3>Apply Instantly</h3>
+                    <p>Submit your application with one click and track your progress</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Get Hired</h3>
+                    <p>Connect with employers and land your dream job</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Companies Section -->
+    <section class="companies" id="companies">
+        <div class="container">
+            <h2 class="section-title">Top Companies Hiring</h2>
+            <div class="companies-grid">
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/google-logo/120/60.jpg" alt="Google">
+                    </div>
+                    <h4>Google</h4>
+                    <span>250+ Jobs</span>
+                </div>
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/microsoft-logo/120/60.jpg" alt="Microsoft">
+                    </div>
+                    <h4>Microsoft</h4>
+                    <span>180+ Jobs</span>
+                </div>
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/amazon-logo/120/60.jpg" alt="Amazon">
+                    </div>
+                    <h4>Amazon</h4>
+                    <span>120+ Jobs</span>
+                </div>
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/apple-logo/120/60.jpg" alt="Apple">
+                    </div>
+                    <h4>Apple</h4>
+                    <span>95+ Jobs</span>
+                </div>
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/meta-logo/120/60.jpg" alt="Meta">
+                    </div>
+                    <h4>Meta</h4>
+                    <span>150+ Jobs</span>
+                </div>
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/tesla-logo/120/60.jpg" alt="Tesla">
+                    </div>
+                    <h4>Tesla</h4>
+                    <span>85+ Jobs</span>
+                </div>
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/netflix-logo/120/60.jpg" alt="Netflix">
+                    </div>
+                    <h4>Netflix</h4>
+                    <span>75+ Jobs</span>
+                </div>
+                <div class="company-card">
+                    <div class="company-logo">
+                        <img src="https://picsum.photos/seed/spotify-logo/120/60.jpg" alt="Spotify">
+                    </div>
+                    <h4>Spotify</h4>
+                    <span>65+ Jobs</span>
+                </div>
+            </div>
+            <div class="companies-cta">
+                <h3>Are you a company looking to hire?</h3>
+                <p>Post your job openings and reach thousands of qualified candidates</p>
+                <button class="btn btn-primary btn-large">Post a Job</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources">
+        <div class="container">
+            <h2 class="section-title">Career Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Resume Builder</h3>
+                    <p>Create professional resumes with our easy-to-use builder tool</p>
+                    <a href="#" class="resource-link">Learn More →</a>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Salary Guide</h3>
+                    <p>Get accurate salary information for your industry and role</p>
+                    <a href="#" class="resource-link">View Salaries →</a>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Career Advice</h3>
+                    <p>Expert tips and guides to advance your career</p>
+                    <a href="#" class="resource-link">Read Articles →</a>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Skill Development</h3>
+                    <p>Online courses to enhance your professional skills</p>
+                    <a href="#" class="resource-link">Browse Courses →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Get the latest job opportunities delivered to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-briefcase"></i> JobPortal</h3>
+                    <p>Your trusted platform for finding the perfect job opportunities and connecting with top employers.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                        <li><a href="#">Resume Builder</a></li>
+                        <li><a href="#">Job Alerts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Employer Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 JobPortal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
